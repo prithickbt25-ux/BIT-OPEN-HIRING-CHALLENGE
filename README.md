@@ -1,0 +1,2 @@
+# BIT-OPEN-HIRING-CHALLENGE
+week 1 task of domain 3 BOSCH DNA
